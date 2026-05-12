@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos</title>
+    <link rel="stylesheet" href="diseño.css">
+    <script src="codigo.js"></script>
+</head>
+<body>
+    <div class="title"> 
+        <h3>Alegra tu cursada y haz tu pedido: </h3>
+    </div>
+
+<div id="pedido">
+    <form>
+        <p>Nombre  <input type="text" id="nombre" placeholder="indique su nombre" required></p>
+        <p>Apellido <input type="text" id="apellido" placeholder="indique su apellido" required></p>
+        <p>Clave UCC <input type="number"id="clave" placeholder="indique su clave UCC" required></p>
+        <p>WhatsApp<input type="number" id="tel" placeholder="Ej:(11) 15 1234-5678" required> </p>
+        <p>¿Qué galleta querés?
+        <select id="postre" required>
+        <option value="chocochips">Chocochips</option>
+        <option value="cuperchocolate">Superchocolate</option>
+        <option value="redvelvet">Red Velvet</option>
+        <option value="lemonpie">Lemon pie</option>
+        </select><br><br>
+        </p>
+        <p>Cantidad <input type="number" id="cantidad" value="1" min="2" max="10" placeholder="Cantidad de galletas"></p>
+        <p>Metodo de pago:  Efectivo <input type="radio" name="pago" value="Efectivo">
+             Transferencia <input type="radio" name="pago" value="Transferencia"></p>
+    
+    <button type="submit" onclick="pedir(event)">PEDIR ♡</button>
+    <button type="submit" onclick="calcular(event)">CALCULAR TOTAL ♡</button>
+    <p id="resul" ></p>
+
+
+    </form>
+
+
+</div>
+</body>
+</html>

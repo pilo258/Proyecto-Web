@@ -1,0 +1,131 @@
+.titulo{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 40px;
+    color: rgb(22, 14, 104);
+
+
+}
+body{
+    background-color: #fffaf0;
+  background-image: radial-gradient(#d2b48c 1px, transparent 1px);
+  background-size: 40px 40px; /* Espaciado de las "migas" */
+}
+.parrafo{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 20px;
+    color: rgb(22, 14, 104);
+    background: #ffb7c5;
+  /* Crea una forma ligeramente irregular */
+  border-radius: 60% 40% 70% 30% / 40% 50% 60% 40%;
+  padding: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+.parrafo1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 20px;
+    background: #ffc1cc;
+  border: 1px solid #eee;
+  border-radius: 15px;
+  padding: 40px;
+  max-width: 650px;
+  margin: 20px auto;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05)
+}
+.tarjeta{        
+    flex-direction: row;
+    justify-content: center; 
+    width: 80%;
+    max-width: 500px;
+    margin: auto;   
+    padding: 30px;
+    text-align: center;
+    color: #4e1f2a;
+
+}
+.producto{
+    flex-direction: column;
+    background-color: white;
+    width: 450px;
+    padding: 19px;
+    border-radius: 15px;
+    border: 2px solid #ffc1cc;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+    font-size: 20px;
+    
+}
+.producto img {
+    width: 100%;            
+    height: 300px;          
+    object-fit: cover;      /* Recorta la imagen para que encaje perfecto */
+    border-radius: 10px;
+}
+.titulo button{
+    background-color: #ffb7c5; 
+
+    padding: 15px 30px; /* Espacio adentro del botón para que no quede apretado */
+    border: none; /* Le saca el borde por defecto */
+    border-radius: 30px; /* Lo hace redondito tipo pastilla */
+    font-size: 18px;
+    font-weight: bold;
+    
+    box-shadow: 0 4px 10px rgba(255, 183, 197, 0.6); 
+    transition: all 0.3s ease; /* Hace que cualquier cambio sea fluido */
+}
+.titulo button:hover{
+    background-color: #3c29a7; 
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 20px rgba(255, 183, 197, 0.8);
+}
+#pedido{
+
+  font-family: 'Quicksand', sans-serif;
+  max-width: 380px;
+  margin: 20px auto;
+  padding: 40px;
+  
+
+  background-color: #ffc8ed;
+  border: 3px solid #4e1f2a; /* Borde muy sutil */
+  border-radius: 40px; /* Bordes muy redondos */
+  box-shadow: 0 15px 35px rgba(255, 192, 203, 0.3);
+  text-align: center;
+}
+.title{
+  color: #6b4b50;
+  text-align: center;
+  margin-top: 0;
+  font-size: 35px;
+}
+#pedido button{
+    width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 30px;
+  background-color: #7b4a52;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(255, 182, 193, 0.5);
+  transition: all 0.3s ease;
+
+}
+#pedido button:hover {
+  background-color: #ffb6c1;
+  transform: scale(1.03); /* Se agranda un poquito al pasar el mouse */
+  box-shadow: 0 6px 20px rgba(255, 182, 193, 0.7);
+}
+.fin {
+    text-align: center;
+    color: #ffb7c5;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+  text-decoration: underline wavy #ffb7c5;
+  text-underline-offset: 5px;
+}
+
