@@ -1,5 +1,5 @@
 function ir(){
-    window.location.href="/pedido.html";
+    window.location.href="pedido.html";
 }
 
 function calcular(event) {
@@ -40,6 +40,6 @@ formulario.addEventListener('submit', function(evento) {
   
   // Si JS llega a esta línea, significa que todos los 'required' se cumplieron
   // Aquí pones tu código para cambiar de página
-  window.location.href = "/final.html"; 
+  window.location.href = "final.html"; 
 });
 }
